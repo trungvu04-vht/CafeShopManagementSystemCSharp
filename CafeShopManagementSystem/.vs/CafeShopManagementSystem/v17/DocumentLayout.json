@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\cafeshopmanagementsystem\\adminaddusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|solutionrelative:cafeshopmanagementsystem\\adminaddusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\cafeshopmanagementsystem\\adminaddusersdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|solutionrelative:cafeshopmanagementsystem\\adminaddusersdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|g:\\c\u00E1 nh\u00E2n\\cafeshopmanagementsystemcsharp\\cafeshopmanagementsystem\\cafeshopmanagementsystem\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|solutionrelative:cafeshopmanagementsystem\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|g:\\c\u00E1 nh\u00E2n\\cafeshopmanagementsystemcsharp\\cafeshopmanagementsystem\\cafeshopmanagementsystem\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|solutionrelative:cafeshopmanagementsystem\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\cafeshopmanagementsystem\\adminaddproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|solutionrelative:cafeshopmanagementsystem\\adminaddproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\cafeshopmanagementsystem\\adminaddproductsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFCA91BE-E943-4BA0-8CE9-1546CF57E2F9}|CafeShopManagementSystem\\CafeShopManagementSystem.csproj|solutionrelative:cafeshopmanagementsystem\\adminaddproductsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminMainForm.cs",
+              "DocumentMoniker": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminMainForm.cs",
+              "RelativeDocumentMoniker": "CafeShopManagementSystem\\AdminMainForm.cs",
+              "ToolTip": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminMainForm.cs",
+              "RelativeToolTip": "CafeShopManagementSystem\\AdminMainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T01:00:40.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminDashboardForm.cs",
+              "DocumentMoniker": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "CafeShopManagementSystem\\AdminDashboardForm.cs",
+              "ToolTip": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminDashboardForm.cs",
+              "RelativeToolTip": "CafeShopManagementSystem\\AdminDashboardForm.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwBAAAAC3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:46:19.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminAddUsersData.cs",
+              "DocumentMoniker": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminAddUsersData.cs",
+              "RelativeDocumentMoniker": "CafeShopManagementSystem\\AdminAddUsersData.cs",
+              "ToolTip": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminAddUsersData.cs",
+              "RelativeToolTip": "CafeShopManagementSystem\\AdminAddUsersData.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAC3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:45:00.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminAddUsers.cs",
+              "DocumentMoniker": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminAddUsers.cs",
+              "RelativeDocumentMoniker": "CafeShopManagementSystem\\AdminAddUsers.cs",
+              "ToolTip": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminAddUsers.cs",
+              "RelativeToolTip": "CafeShopManagementSystem\\AdminAddUsers.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwBIAAAC3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:44:22.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminAddProductsData.cs",
+              "DocumentMoniker": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminAddProductsData.cs",
+              "RelativeDocumentMoniker": "CafeShopManagementSystem\\AdminAddProductsData.cs",
+              "ToolTip": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminAddProductsData.cs",
+              "RelativeToolTip": "CafeShopManagementSystem\\AdminAddProductsData.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAiwBcAAAC3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:44:04.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminAddProducts.cs",
+              "DocumentMoniker": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminAddProducts.cs",
+              "RelativeDocumentMoniker": "CafeShopManagementSystem\\AdminAddProducts.cs",
+              "ToolTip": "G:\\C\u00E1 Nh\u00E2n\\CafeShopManagementSystemCSharp\\CafeShopManagementSystem\\CafeShopManagementSystem\\AdminAddProducts.cs",
+              "RelativeToolTip": "CafeShopManagementSystem\\AdminAddProducts.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowBYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:41:51.124Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
